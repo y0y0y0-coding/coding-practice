@@ -175,13 +175,13 @@ Python3
 - [ ] Coin Change (Medium)
 
 ### Binary Search
-- [ ] Search Insert Position (Easy)
+- [x] Search Insert Position (Easy)
 - [ ] Find Minimum in Rotated Sorted Array (Medium)
 - [ ] Search in Rotated Sorted Array (Medium)
 - [ ] Capacity To Ship Packages Within D Days (Medium)
 
 ### Recursion
-- [ ] Pow(x, n) (Medium)
+- [x] Pow(x, n) (Medium)
 - [ ] K-th Symbol in Grammar (Medium)
 - [ ] Split BST (Medium)
 
