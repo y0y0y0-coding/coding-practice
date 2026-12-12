@@ -186,7 +186,7 @@ Python3
 - [ ] Split BST (Medium)
 
 ### Sliding Window
-- [ ] Longest Substring Without Repeating Characters (Medium)
+- [x] Longest Substring Without Repeating Characters (Medium)
 - [ ] Minimum Size Subarray Sum (Medium)
 
 ### Greedy + Backtracking
