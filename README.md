@@ -190,7 +190,7 @@ Python3
 - [ ] Minimum Size Subarray Sum (Medium)
 
 ### Greedy + Backtracking
-- [ ] Permutations (Medium)
+- [x] Permutations (Medium)
 - [ ] Subsets (Medium)
 - [ ] Combination Sum (Medium)
 - [ ] Generate Parentheses (Medium)
